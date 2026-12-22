@@ -1,0 +1,16 @@
+/* Article title styling mirrors Prophet Mentions; the shared banner geometry
+   and colors come from the existing site stylesheet. */
+body.gb-refresh--blog-post #header h1.title,
+body.gb-refresh--blog-post .mgb-guide__hero > h1,
+body.gb-refresh--blog-post .gb-study-article > h1 {
+  text-align:center;
+  color:#242738;
+  font-size:clamp(26px,3.8vw,37px);
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:-.025em;
+}
+body.gb-refresh--blog-post .gb-page-banner > a {
+  display:block;
+  flex:none;
+}
