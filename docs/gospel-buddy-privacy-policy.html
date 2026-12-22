@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en-us">
 
 <head>
 
@@ -50,7 +50,6 @@
   invalid/duplicated markup in the old header.html/header2.html files.
 -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <link href="../assets/img/gospel-buddy-icon.png" rel="icon" type="image/png">
 <link rel="stylesheet" type="text/css" href="../assets/static/css-6c515bb94fc8cea117.css">
 
@@ -106,9 +105,53 @@
 
 
 
+<link rel="stylesheet" href="../assets/css/reading-room.css">
+<link rel="stylesheet" href="../assets/css/study-articles.css">
+<style>
+/* Policy page presentation only; its wording and link remain unchanged. */
+.gb-refresh--policy .gb-policy-content {
+  max-width:800px;
+  margin:24px auto 48px;
+  padding:26px 30px;
+  background:#fff;
+  border:1px solid #d7d8d6;
+  border-radius:8px;
+}
+.gb-refresh--policy .gb-policy-content .section {
+  margin:0;
+  padding:18px 0;
+  border-top:1px solid #e0e0dd;
+}
+.gb-refresh--policy .gb-policy-content .section:first-child {
+  border-top:0;
+  padding-top:0;
+}
+.gb-refresh--policy .gb-policy-content .section:last-child { padding-bottom:0; }
+.gb-refresh--policy .gb-policy-content h2 {
+  font-size:21px;
+  line-height:1.35;
+  margin:0 0 12px;
+}
+.gb-refresh--policy .gb-policy-content p,
+.gb-refresh--policy .gb-policy-content li {
+  font-size:16px;
+  line-height:1.65;
+  overflow-wrap:anywhere;
+}
+.gb-refresh--policy .gb-policy-content p:last-child { margin-bottom:0; }
+.gb-refresh--policy .gb-policy-content hr { border-color:#d7d8d6; margin:22px 0 14px; }
+.gb-refresh--policy .gb-policy-content hr + p { color:#515463; font-size:14px; }
+@media(max-width:700px) {
+  .gb-refresh--policy .gb-policy-content { padding:20px 18px; margin:20px auto 36px; }
+  .gb-refresh--policy .gb-policy-content h2 { font-size:19px; }
+}
+@media print {
+  .gb-refresh--policy .gb-policy-content { border:0; padding:0; }
+}
+</style>
 </head>
 
-<body>
+<body class="gb-refresh gb-refresh--editorial gb-refresh--policy">
 
 
 <div class="container-fluid main-container">
@@ -174,7 +217,7 @@
 
 
 
-<h1 class="title toc-ignore">My Gospel Buddy Privacy Policy</h1>
+<h1 class="title toc-ignore text-center">My Gospel Buddy Privacy Policy</h1>
 
 </div>
 
@@ -185,7 +228,7 @@
   extension's Privacy Policy link in the Chrome Web Store / Edge Add-ons
   listings. Moving it would 404 that listing until manually updated there.
 -->
-<p><br> <br></p>
+<main class="gb-study-article gb-policy-content" aria-label="Privacy policy">
 <div id="data-collection" class="section level2">
 <h2>Data Collection</h2>
 <p>Gospel Buddy Chrome Extension does not collect any personal data or
@@ -230,6 +273,7 @@ through the extension’s update notes and documentation.</p>
 <hr />
 <p>This privacy policy was last updated on December 27th, 2023.</p>
 </div>
+</main>
 
 <!--
   _includes/footer.html
