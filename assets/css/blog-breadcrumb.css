@@ -1,0 +1,22 @@
+/* Blog / article category, matching the original study-article breadcrumb. */
+body.gb-refresh--blog-post .gb-blog-breadcrumb {
+  font-size:14px;
+  line-height:1.5;
+  font-weight:400;
+  color:#515463;
+  text-align:left;
+  margin:0 0 12px;
+}
+body.gb-refresh--blog-post .gb-blog-breadcrumb a {
+  color:#95291f;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+body.gb-refresh--blog-post #header > .gb-blog-breadcrumb {
+  max-width:870px;
+  margin-left:auto;
+  margin-right:auto;
+}
+body.gb-refresh--blog-post .mgb-guide > .gb-blog-breadcrumb {
+  margin:0 0 12px;
+}
