@@ -29,3 +29,16 @@ body.gb-refresh--search #scriptureForm > .gb-scripture-settings {
     font-size:15px;
   }
 }
+
+/* Keep the guide, settings, and search controls inside a single padded card. */
+body.gb-refresh--search .gb-search-card--search > .gb-settings-dropdown {
+  border:1px solid #b8bbc0;
+  border-radius:5px;
+  margin:0 0 16px;
+}
+body.gb-refresh--search .gb-search-card--search > .gb-settings-dropdown > .gb-settings-dropdown__summary {
+  border-radius:4px;
+}
+body.gb-refresh--search .gb-search-card--search > .gb-settings-dropdown[open] > .gb-settings-dropdown__summary {
+  border-radius:4px 4px 0 0;
+}
