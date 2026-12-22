@@ -1,5 +1,5 @@
 /* Search guide only. Keep shared navigation and tool styles untouched. */
-.mgb-guide{--guide-ink:#17283d;--guide-muted:#48586a;--guide-red:#952e35;--guide-line:#dbdfe4;--guide-wash:#f5f3f0;width:min(100% - 32px,976px);margin:0 auto 56px;color:var(--guide-ink);font-size:16px;line-height:1.65}
+.mgb-guide{--guide-ink:#17283d;--guide-muted:#48586a;--guide-red:#952e35;--guide-line:#dbdfe4;--guide-wash:#f5f3f0;width:min(100% - 32px,976px);margin:24px auto 56px;color:var(--guide-ink);font-size:16px;line-height:1.65}
 .mgb-guide *{box-sizing:border-box}
 .mgb-guide h1,.mgb-guide h2,.mgb-guide h3{color:var(--guide-ink);font-weight:700;line-height:1.13;margin:0 0 10.4px}
 .mgb-guide h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.045em;max-width:15ch}
@@ -21,7 +21,7 @@
 .mgb-guide__choice-link{font-weight:700;text-decoration:underline;text-underline-offset:.2em}
 .mgb-guide__section{padding:32px 0;border-bottom:1px solid var(--guide-line);scroll-margin-top:96px}
 .mgb-guide__section-head{margin-bottom:23.2px}
-.mgb-guide .mgb-guide__button{display:inline-block;border:1px solid var(--guide-red);padding:6.72px 10.4px;font-weight:700;text-decoration:none}
+.mgb-guide .mgb-guide__button{display:inline-block;border:1px solid var(--guide-red);padding:8px 12px;min-height:44px;font-weight:700;text-decoration:none}
 .mgb-guide .mgb-guide__button:hover{background:var(--guide-wash);text-decoration:underline}
 .mgb-guide ol,.mgb-guide ul{margin:0 0 22.4px;padding-left:24px;max-width:64ch}
 .mgb-guide li+li{margin-top:6.72px}
