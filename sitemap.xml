@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    <url>
       <loc>https://www.mygospelbuddy.com/</loc>
+      <lastmod>2026-12-22</lastmod>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
    </url>
@@ -17,26 +18,31 @@
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/search/</loc>
+      <lastmod>2026-12-22</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/search/scriptures</loc>
+      <lastmod>2026-12-22</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/search/words</loc>
+      <lastmod>2026-12-22</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/bingo/</loc>
+      <lastmod>2026-12-22</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/blog/</loc>
+      <lastmod>2026-12-22</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.7</priority>
    </url>
@@ -50,17 +56,22 @@
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/blog/prophet-names-over-time.html</loc>
+      <lastmod>2026-12-22</lastmod>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/blog/using-conference-text-search.html</loc>
+      <lastmod>2026-12-22</lastmod>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/blog/find-scripture-from-a-phrase.html</loc>
+      <lastmod>2026-12-22</lastmod>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/blog/study-general-conference-by-topic.html</loc>
+      <lastmod>2026-12-22</lastmod>
    </url>
    <url>
       <loc>https://www.mygospelbuddy.com/blog/choose-general-conference-bingo-difficulty.html</loc>
+      <lastmod>2026-12-22</lastmod>
    </url>
 </urlset>
